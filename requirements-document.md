@@ -4,7 +4,7 @@
 **Documento de requisitos - Histórias de Usuário**
 
 |**Enviar mensagem para um contato específico**|**Média**|**5**|
-| :-: | :-: | :-: |
+| :-: | 
 |<p>**História do usuário:**</p><p></p><p>Como um usuário comum;</p><p>Gostaria de indicar um contato do WhatsApp;</p><p>Para que eu possa enviar uma mensagem por voz;</p>|||
 |<p>**Critérios de aceitação:**</p><p></p><p>O número de contato deve existir;</p><p>O nome do contato deve ser aproximado com o que foi falado;</p><p>Se não encontrar o contato, o sistema deve informar que não foi encontrado;</p>|||
 
