@@ -1,7 +1,7 @@
 
 ﻿![](Aspose.Words.5c8ed05e-3da7-4fe8-934d-40f6e756e62c.001.png)
 
-**Documento de requisitos**
+**Documento de requisitos - Histórias de Usuário**
 
 |**Enviar mensagem para um contato específico**|**Média**|**5**|
 | :-: | :-: | :-: |
