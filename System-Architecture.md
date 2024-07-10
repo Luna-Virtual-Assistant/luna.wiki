@@ -1,1 +1,1 @@
-![untitled](https://github.com/Luna-Virtual-Assistant/luna/assets/105653717/0256216c-c01a-4429-b1be-1ac4a358c2a8)
+![Modelo de Arquitetura - LUNA](https://github.com/Luna-Virtual-Assistant/luna/assets/105653717/eb9e8605-0ce2-467b-83c5-76aee8a597ec)
